@@ -1,0 +1,21 @@
+ID Producto;Nombre del Producto;Categoría;Marca;Valor;Url img
+1;Alimento para Gatitos 1kg;Alimento;Gatito;$ 21;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Gatito.png
+2;Alimento para Gato adulto 1kg;Alimento;Gatito;$ 24;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Adulto%2BGatito.png
+3;Alimento para Gato sénior 1kg;Alimento;Gatito;$ 27;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/S%C3%A9nior%2BGatito.pngmulas-dax/Ra%C3%A7%C3%A3o+s%C3%AAnior+Gatito.png
+4;Aperitivo;Alimento;Gatito;$ 6;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Aperitivo%2BGatito.png
+5;Ratón;Juguete;Gatito;$ 7;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Rat%C3%B3n%2BGatito.png
+6;Varita;Juguete;Gatito;$ 20;https://caelum-online-public.s3.amazonaws.com/2673-formulas-dax/Varinha+Gatito.png
+7;Ropa de invierno;Ropa;Gatito;$ 60;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Ropa%2Bde%2B+verano%2BGatito.png
+8;Ropa de verano;Ropa;Gatito;$ 45;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Ropa%2Bde%2Binvierno%2BGatito.png
+9;Collar;Accesorio;Gatito;$ 30;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Collar%2BGatito.png
+10;Correa;Accesorio;Gatito;$ 70;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Correa%2BGatito.png
+11;Alimento para cachorros 1kg;Alimento;Perrito;$ 42;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Cachorros%2BPerrito.png
+12;Alimento para perro adulto 1kg;Alimento;Perrito;$ 46;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Adultos%2BPerrito.png
+13;Alimento para perro sénior 1kg;Alimento;Perrito;$ 50;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/S%C3%A9nior%2BPerrito.png
+14;Aperitivo;Alimento;Perrito;$ 2.5;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Aperitivo%2BPerrito.png
+15;Pelota;Juguete;Perrito;$ 7;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Pelota%2BPerrito.png
+16;Hueso;Juguete;Perrito;$ 25;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Rueso%2BPerrito.png
+17;Ropa de invierno;Ropa;Perrito;$ 60;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Ropa%2Bde%2B+invierno%2BPerrito.png
+18;Ropa de verano;Ropa;Perrito;$ 45;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Ropa%2Bde%2B+verano%2BPerrito.png
+19;Collar;Accesorio;Perrito;$ 40;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Collar%2BPerrito.png
+20;Correa;Accesorio;Perrito;$ 80;https://caelum-online-public.s3.amazonaws.com/ESP+-+2038+-+Power+BI/Correa%2BPerrito.png
